@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ranjith Kumar Reddy | Full-Stack &amp; AI Engineer</title>
+  <meta name="description" content="Portfolio of Sirigireddy Ranjith Kumar Reddy — Software Engineer with 3+ years in full-stack development, AI engineering (LLMs, RAG), React, Node.js, Java, Spring Boot, Python and PostgreSQL." />
+  <meta name="author" content="Sirigireddy Ranjith Kumar Reddy" />
+  <meta name="theme-color" content="#04070f" />
+  <meta property="og:title" content="Ranjith Kumar Reddy | Full-Stack &amp; AI Engineer" />
+  <meta property="og:description" content="Full-stack & AI engineering portfolio — enterprise workflows, REST APIs, RAG assistants and more." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2304070f'/%3E%3Cpath d='M32 6 56 32 32 58 8 32Z' fill='none' stroke='%2335e0ff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%238b5cf6'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;900&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="importmap">
+    { "imports": { "three": "https://unpkg.com/three@0.161.0/build/three.module.js" } }
+  </script>
+  <noscript>
+    <style>
+      #preloader { display: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+    </style>
+  </noscript>
+</head>
+
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader" aria-hidden="true">
+    <div class="pre-box">
+      <div class="pre-mark">[ R ]</div>
+      <div class="pre-title">SYSTEM INITIALIZATION</div>
+      <div class="pre-bar"><span id="preFill"></span></div>
+      <div class="pre-meta">
+        <span id="preStatus">BOOTING RANJITH.SYS…</span>
+        <span id="prePct">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ BACKGROUND LAYERS ============ -->
+  <div class="bg-glow bg-glow--cyan" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--violet" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- ============ CUSTOM CURSOR ============ -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ============ SCROLL PROGRESS ============ -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollFill"></span></div>
+
+  <!-- ============ HUD HEADER ============ -->
+  <header class="hud" id="hud">
+    <div class="hud__inner container">
+      <a class="hud__logo" href="#home" data-toast="SYSTEM: MAX LEVEL ALREADY ACHIEVED.">
+        <span class="hud__logo-mark">R</span>
+        <span class="hud__logo-text">RANJITH<em>.SYS</em></span>
+      </a>
+
+      <nav class="hud__nav" id="mainNav" aria-label="Primary">
+        <a href="#about"><i>01</i>STATUS</a>
+        <a href="#skills"><i>02</i>SKILLS</a>
+        <a href="#experience"><i>03</i>QUESTS</a>
+        <a href="#projects"><i>04</i>DUNGEONS</a>
+        <a href="#education"><i>05</i>ARCHIVE</a>
+        <a href="#contact"><i>06</i>CONTACT</a>
+      </nav>
+
+      <div class="hud__right">
+        <div class="hud__clock" title="System time">
+          <span class="hud__clock-dot"></span>
+          <span id="sysClock">00:00:00</span>
+        </div>
+        <a class="btn btn--sm btn--primary" href="assets/Ranjith_FDE_Resume.pdf" download data-toast="SYSTEM: RESUME SUMMONED.">DOWNLOAD CV</a>
+        <button class="hud__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#home"><i>00</i>SUMMON</a>
+      <a href="#about"><i>01</i>STATUS</a>
+      <a href="#skills"><i>02</i>SKILLS</a>
+      <a href="#experience"><i>03</i>QUESTS</a>
+      <a href="#projects"><i>04</i>DUNGEONS</a>
+      <a href="#education"><i>05</i>ARCHIVE</a>
+      <a href="#contact"><i>06</i>CONTACT</a>
+    </nav>
+    <div class="mobile-menu__foot">SYSTEM MENU — RANJITH.SYS v1.0</div>
+  </div>
+
+  <!-- ============ SIDE DOT NAV ============ -->
+  <nav class="dot-nav" id="dotNav" aria-label="Section progress">
+    <a href="#home" class="is-active"><i></i><span>00 · SUMMON</span></a>
+    <a href="#about"><i></i><span>01 · STATUS</span></a>
+    <a href="#skills"><i></i><span>02 · SKILLS</span></a>
+    <a href="#experience"><i></i><span>03 · QUESTS</span></a>
+    <a href="#projects"><i></i><span>04 · DUNGEONS</span></a>
+    <a href="#education"><i></i><span>05 · ARCHIVE</span></a>
+    <a href="#contact"><i></i><span>06 · CONTACT</span></a>
+  </nav>
+
+  <main>
+
+    <!-- ============ 00 · HERO ============ -->
+    <section class="section section--hero" id="home" data-label="00 · SUMMON">
+      <canvas id="gateCanvas" class="gate-canvas" aria-hidden="true"></canvas>
+      <div class="gate-fallback" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="kicker reveal">[ SYSTEM NOTIFICATION ]</p>
+          <p class="hero__greet reveal" id="heroGreet">GREETINGS, HUNTER.</p>
+
+          <h1 class="hero__title reveal">
+            <span class="hero__title-line">SIRIGIREDDY</span>
+            <span class="hero__title-line hero__title-line--accent">RANJITH KUMAR REDDY</span>
+          </h1>
+
+          <p class="hero__role reveal">
+            <span class="hero__role-label">CLASS:</span>
+            <span class="typed" id="typedRole"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__desc reveal">
+            Software Engineer with <b>3+ years</b> building full-stack applications, enterprise
+            workflows, REST APIs and database-driven systems — plus hands-on AI engineering with
+            LLMs, RAG and workflow automation. Now questing for a <b>Forward Deployed Engineer</b> role.
+          </p>
+
+          <div class="hero__cta reveal">
+            <a class="btn btn--primary" href="#projects">ENTER THE GATE</a>
+            <a class="btn btn--ghost" href="assets/Ranjith_FDE_Resume.pdf" download data-toast="SYSTEM: RESUME SUMMONED.">SUMMON RESUME</a>
+          </div>
+
+          <ul class="hero__stats reveal">
+            <li><b class="stat-num" data-count="3" data-suffix="+">0</b><span>YEARS EXPERIENCE</span></li>
+            <li><b class="stat-num" data-count="2">0</b><span>ENTERPRISE DOMAINS</span></li>
+            <li><b class="stat-num" data-count="30" data-suffix="+">0</b><span>TECHNOLOGIES</span></li>
+            <li><b class="stat-num" data-count="8.3" data-decimals="1">0</b><span>CGPA</span></li>
+          </ul>
+        </div>
+
+        <aside class="hero__aside reveal">
+          <div class="sys-window">
+            <div class="sys-window__bar"><span>[ QUEST LOG ]</span><i class="sys-window__leds"></i></div>
+            <div class="sys-window__body">
+              <p class="sys-window__title">QUEST ACCEPTED</p>
+              <p class="sys-window__text">Deploy a Full-Stack &amp; AI Engineer to your team.</p>
+              <p class="sys-window__row"><span>DIFFICULTY</span><b class="rank rank--s">S RANK</b></p>
+              <p class="sys-window__row"><span>REWARD</span><b>S-RANK TALENT</b></p>
+              <p class="sys-window__row"><span>STATUS</span><b class="ok">● AVAILABLE NOW</b></p>
+            </div>
+          </div>
+
+          <div class="sys-window sys-window--dim">
+            <div class="sys-window__bar"><span>[ ACTIVE EFFECT ]</span></div>
+            <div class="sys-window__body sys-window__body--row">
+              <span class="buff">+ FULL-STACK</span>
+              <span class="buff">+ RAG / LLM</span>
+              <span class="buff">+ MICROSERVICES</span>
+              <span class="buff">+ PROD DEBUGGING</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <a class="hero__scroll" href="#about" aria-label="Scroll to next section">
+        <span>SCROLL</span>
+        <i class="hero__scroll-track"><b></b></i>
+      </a>
+    </section>
+
+    <!-- ============ 01 · ABOUT / STATUS ============ -->
+    <section class="section" id="about" data-label="01 · STATUS">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker">[ 01 · STATUS WINDOW ]</p>
+          <h2 class="sec-title">HUNTER PROFILE</h2>
+          <span class="sec-rule"></span>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__portrait reveal">
+            <div class="portrait tilt">
+              <div class="portrait__frame">
+                <img src="assets/profile.jpg" alt="Portrait of Sirigireddy Ranjith Kumar Reddy" width="900" height="900" loading="lazy" />
+                <span class="portrait__scan" aria-hidden="true"></span>
+                <span class="portrait__corner portrait__corner--tl" aria-hidden="true"></span>
+                <span class="portrait__corner portrait__corner--br" aria-hidden="true"></span>
+                <span class="rank-badge" title="Rank">S</span>
+              </div>
+              <div class="portrait__plate">
+                <b>SIRIGIREDDY R. K. REDDY</b>
+                <span>SOFTWARE ENGINEER · HYDERABAD, IN</span>
+              </div>
+            </div>
+
+            <div class="status-pill">
+              <span class="status-pill__dot"></span>
+              OPEN TO OPPORTUNITIES
+            </div>
+          </div>
+
+          <div class="about__body">
+            <div class="panel reveal">
+              <div class="panel__bar"><span>[ PROFESSIONAL SUMMARY ]</span></div>
+              <div class="panel__body">
+                <p>
+                  Software Engineer with <b>3+ years</b> of experience building full-stack applications,
+                  enterprise workflows, REST APIs and database-driven systems. Experienced in
+                  <b>React.js, Node.js, Java, Spring Boot, Python, PostgreSQL</b> and microservices.
+                </p>
+                <p>
+                  Hands-on experience developing AI-powered applications using <b>LLMs,
+                  Retrieval-Augmented Generation (RAG)</b>, API integrations and workflow automation.
+                  Skilled in understanding operational requirements, integrating software systems,
+                  troubleshooting production issues and delivering end-to-end technical solutions.
+                </p>
+                <p>
+                  Interested in applying full-stack and AI engineering skills to customer-facing
+                  problem solving and <b>Forward Deployed Engineering</b>.
+                </p>
+              </div>
+            </div>
+
+            <div class="facts reveal">
+              <div class="fact"><span>LOCATION</span><b>Hyderabad, India</b></div>
+              <div class="fact"><span>PHONE</span><b><a href="tel:+918008257039">+91 8008257039</a></b></div>
+              <div class="fact"><span>EMAIL</span><b><a href="mailto:ranjithkumarreddy3108@gmail.com">ranjithkumarreddy3108@gmail.com</a></b></div>
+              <div class="fact"><span>GITHUB</span><b><a href="https://github.com/ranjith-fullstack" target="_blank" rel="noopener">ranjith-fullstack</a></b></div>
+              <div class="fact"><span>EXPERIENCE</span><b>Aug 2023 — Present</b></div>
+              <div class="fact"><span>FOCUS</span><b>Full-Stack · AI Engineering</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 · SKILLS ============ -->
+    <section class="section" id="skills" data-label="02 · SKILLS">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker">[ 02 · SKILL MATRIX ]</p>
+          <h2 class="sec-title">ABILITIES</h2>
+          <span class="sec-rule"></span>
+        </header>
+
+        <div class="meters reveal">
+          <div class="meter" data-value="92">
+            <div class="meter__head"><span>FRONTEND ENGINEERING</span><b>92%</b></div>
+            <div class="meter__track"><i></i></div>
+          </div>
+          <div class="meter" data-value="90">
+            <div class="meter__head"><span>BACKEND &amp; APIS</span><b>90%</b></div>
+            <div class="meter__track"><i></i></div>
+          </div>
+          <div class="meter" data-value="86">
+            <div class="meter__head"><span>AI / GENERATIVE AI</span><b>86%</b></div>
+            <div class="meter__track"><i></i></div>
+          </div>
+          <div class="meter" data-value="80">
+            <div class="meter__head"><span>DEVOPS &amp; DATA</span><b>80%</b></div>
+            <div class="meter__track"><i></i></div>
+          </div>
+        </div>
+
+        <div class="skill-grid">
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ PROGRAMMING LANGUAGES ]</span></div>
+            <div class="panel__body chips">
+              <span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span>
+              <span>HTML5</span><span>CSS3</span><span>Rust</span>
+            </div>
+          </article>
+
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ FRONTEND TECHNOLOGIES ]</span></div>
+            <div class="panel__body chips">
+              <span>React.js</span><span>React Native</span><span>Bootstrap</span><span>Material UI</span>
+            </div>
+          </article>
+
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ BACKEND TECHNOLOGIES ]</span></div>
+            <div class="panel__body chips">
+              <span>Node.js</span><span>Express.js</span><span>Fast API</span><span>Spring Boot</span><span>RESTful APIs</span>
+            </div>
+          </article>
+
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ AI &amp; GENERATIVE AI ]</span></div>
+            <div class="panel__body chips">
+              <span>LLMs</span><span>Retrieval-Augmented Generation</span><span>Prompt Engineering</span><span>AI Chatbots</span>
+            </div>
+          </article>
+
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ AI AGENTS &amp; INTEGRATION ]</span></div>
+            <div class="panel__body chips">
+              <span>Model Context Protocol</span><span>API Integrations</span><span>Webhooks</span>
+            </div>
+          </article>
+
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ DATA &amp; AUTOMATION ]</span></div>
+            <div class="panel__body chips">
+              <span>Data Pipelines</span><span>ETL / ELT</span><span>n8n Workflows</span>
+            </div>
+          </article>
+
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ DATABASES ]</span></div>
+            <div class="panel__body chips">
+              <span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span>
+            </div>
+          </article>
+
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ DEVOPS &amp; TOOLS ]</span></div>
+            <div class="panel__body chips">
+              <span>Docker</span><span>Docker Compose</span><span>CI/CD</span><span>Git</span>
+              <span>Postman</span><span>AWS</span><span>STS</span><span>Cursor AI</span>
+            </div>
+          </article>
+
+          <article class="panel skill reveal">
+            <div class="panel__bar"><span>[ ENGINEERING PRACTICES ]</span></div>
+            <div class="panel__body chips">
+              <span>JWT Auth</span><span>API Testing</span><span>Integration Testing</span>
+              <span>Debugging</span><span>Data Validation</span><span>Microservices</span><span>Agile</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 · EXPERIENCE ============ -->
+    <section class="section" id="experience" data-label="03 · QUESTS">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker">[ 03 · QUEST LOG ]</p>
+          <h2 class="sec-title">WORK EXPERIENCE</h2>
+          <span class="sec-rule"></span>
+        </header>
+
+        <div class="timeline">
+          <article class="quest panel reveal">
+            <span class="quest__node" aria-hidden="true"></span>
+            <div class="quest__head">
+              <div>
+                <p class="quest__company">QUANTUM ASIA PVT LTD</p>
+                <h3>Software Developer</h3>
+              </div>
+              <div class="quest__meta">
+                <span class="quest__date">AUG 2025 — PRESENT</span>
+                <span class="quest__loc">HYDERABAD</span>
+                <span class="quest__status">ACTIVE</span>
+              </div>
+            </div>
+
+            <p class="quest__project">
+              <span class="quest__project-label">PROJECT</span>
+              NRTS — Nurses Registration &amp; Tracking System
+              <span class="tag">GOVERNMENT HEALTHCARE</span>
+            </p>
+
+            <ul class="quest__bullets">
+              <li>Developed and enhanced government healthcare workflows covering nurse registration, renewal, verification and application tracking.</li>
+              <li>Integrated frontend workflows with backend services and PostgreSQL to support business operations.</li>
+              <li>Developed chatbot functionality with API integrations to assist users with application-related queries.</li>
+              <li>Investigated application issues, debugged backend and database problems, and supported production issue resolution.</li>
+              <li>Collaborated on workflow improvements based on operational requirements and application feedback.</li>
+            </ul>
+
+            <div class="chips chips--tech">
+              <span>Java</span><span>JSP</span><span>Struts</span><span>AngularJS</span>
+              <span>JavaScript</span><span>HTML</span><span>CSS</span><span>PostgreSQL</span><span>REST APIs</span>
+            </div>
+          </article>
+
+          <article class="quest panel reveal">
+            <span class="quest__node" aria-hidden="true"></span>
+            <div class="quest__head">
+              <div>
+                <p class="quest__company">IRA INFOSOLUTIONS PVT LTD</p>
+                <h3>Software Developer</h3>
+              </div>
+              <div class="quest__meta">
+                <span class="quest__date">AUG 2023 — AUG 2025</span>
+                <span class="quest__loc">BANGALORE</span>
+                <span class="quest__status quest__status--done">CLEARED</span>
+              </div>
+            </div>
+
+            <p class="quest__project">
+              <span class="quest__project-label">PROJECT</span>
+              IVRS — Telecom Billing &amp; Invoice Management System
+              <span class="tag">TELECOMMUNICATIONS</span>
+            </p>
+
+            <ul class="quest__bullets">
+              <li>Developed full-stack modules for subscriber management, billing, payments and invoice processing using React.js and Spring Boot.</li>
+              <li>Designed and integrated REST APIs and microservices to support enterprise billing workflows.</li>
+              <li>Built reusable frontend components and integrated backend services across application modules.</li>
+              <li>Worked with MySQL database queries, debugging and performance improvements.</li>
+              <li>Supported containerization and deployment workflows using Docker, GitHub Actions and AWS.</li>
+              <li>Performed API testing, integration testing, debugging and production issue resolution.</li>
+            </ul>
+
+            <div class="chips chips--tech">
+              <span>React.js</span><span>JavaScript</span><span>Bootstrap</span><span>Java</span>
+              <span>Spring Boot</span><span>REST APIs</span><span>Microservices</span>
+              <span>MySQL</span><span>Docker</span><span>GitHub</span><span>AWS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 · PROJECTS ============ -->
+    <section class="section" id="projects" data-label="04 · DUNGEONS">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker">[ 04 · DUNGEONS CLEARED ]</p>
+          <h2 class="sec-title">PROJECTS</h2>
+          <span class="sec-rule"></span>
+        </header>
+
+        <div class="proj-grid">
+          <article class="proj reveal tilt">
+            <div class="proj__art" aria-hidden="true">
+              <svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" role="img">
+                <defs>
+                  <linearGradient id="ragBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#150b2e"/><stop offset="100%" stop-color="#060a16"/>
+                  </linearGradient>
+                  <radialGradient id="ragCore" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#c084fc"/><stop offset="60%" stop-color="#7c3aed" stop-opacity=".55"/>
+                    <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="190" fill="url(#ragBg)"/>
+                <g stroke="#35e0ff" stroke-opacity=".10">
+                  <path d="M0 40H400M0 80H400M0 120H400M0 160H400"/>
+                  <path d="M40 0V190M100 0V190M160 0V190M220 0V190M280 0V190M340 0V190"/>
+                </g>
+                <circle cx="200" cy="95" r="70" fill="url(#ragCore)"/>
+                <g fill="none" stroke="#a855f7" stroke-width="1.5" opacity=".9">
+                  <polygon points="200,45 243,70 243,120 200,145 157,120 157,70"/>
+                  <polygon points="200,60 230,77 230,113 200,130 170,113 170,77" opacity=".6"/>
+                </g>
+                <g fill="#35e0ff">
+                  <circle cx="120" cy="50" r="3"/><circle cx="300" cy="60" r="3"/>
+                  <circle cx="110" cy="140" r="3"/><circle cx="310" cy="145" r="3"/>
+                  <circle cx="200" cy="95" r="4.5" fill="#e9d5ff"/>
+                </g>
+                <g stroke="#35e0ff" stroke-opacity=".55">
+                  <path d="M120 50 200 95 300 60M110 140 200 95 310 145"/>
+                </g>
+              </svg>
+              <span class="proj__art-glow"></span>
+            </div>
+
+            <div class="proj__body">
+              <div class="proj__top">
+                <span class="rank rank--s">S RANK</span>
+                <span class="proj__type">AI · RAG SYSTEM</span>
+              </div>
+              <h3>Enterprise RAG AI Assistant</h3>
+              <p>
+                An enterprise knowledge assistant using Retrieval-Augmented Generation to retrieve
+                relevant information from internal documents and answer with cited sources.
+              </p>
+              <ul class="proj__list">
+                <li>Document ingestion, text chunking, embedding generation and vector-based retrieval.</li>
+                <li>FastAPI endpoints for document processing, query handling and AI response generation.</li>
+                <li>PostgreSQL + pgvector for storing and retrieving document embeddings.</li>
+                <li>Source-aware responses, tested across representative queries for answer quality.</li>
+              </ul>
+              <div class="chips chips--tech">
+                <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>Ollama</span>
+              </div>
+              <div class="proj__links">
+                <a href="https://github.com/ranjith-fullstack" target="_blank" rel="noopener">VIEW ON GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj reveal tilt">
+            <div class="proj__art" aria-hidden="true">
+              <svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" role="img">
+                <defs>
+                  <linearGradient id="retBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#062033"/><stop offset="100%" stop-color="#050a16"/>
+                  </linearGradient>
+                  <radialGradient id="retCore" cx="50%" cy="45%" r="55%">
+                    <stop offset="0%" stop-color="#67e8f9"/><stop offset="60%" stop-color="#0891b2" stop-opacity=".5"/>
+                    <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="190" fill="url(#retBg)"/>
+                <g stroke="#35e0ff" stroke-opacity=".10">
+                  <path d="M0 40H400M0 80H400M0 120H400M0 160H400"/>
+                  <path d="M40 0V190M100 0V190M160 0V190M220 0V190M280 0V190M340 0V190"/>
+                </g>
+                <circle cx="200" cy="85" r="72" fill="url(#retCore)"/>
+                <g fill="none" stroke="#35e0ff" stroke-width="1.5">
+                  <rect x="158" y="43" width="84" height="84" transform="rotate(45 200 85)"/>
+                  <rect x="176" y="61" width="48" height="48" opacity=".6"/>
+                </g>
+                <g fill="#35e0ff" opacity=".95">
+                  <rect x="120" y="120" width="14" height="34"/>
+                  <rect x="142" y="106" width="14" height="48"/>
+                  <rect x="164" y="94" width="14" height="60" fill="#67e8f9"/>
+                </g>
+                <g fill="#a855f7" opacity=".9">
+                  <rect x="248" y="112" width="14" height="42"/>
+                  <rect x="270" y="98" width="14" height="56"/>
+                  <rect x="292" y="86" width="14" height="68"/>
+                </g>
+                <circle cx="200" cy="85" r="5" fill="#e0f7ff"/>
+              </svg>
+              <span class="proj__art-glow"></span>
+            </div>
+
+            <div class="proj__body">
+              <div class="proj__top">
+                <span class="rank rank--a">A RANK</span>
+                <span class="proj__type">FULL-STACK · WEB APP</span>
+              </div>
+              <h3>Retail Management System</h3>
+              <p>
+                A full-stack retail management application that streamlines sales, inventory
+                tracking and customer management workflows.
+              </p>
+              <ul class="proj__list">
+                <li>Responsive React.js interfaces for managing retail operations.</li>
+                <li>RESTful APIs with Node.js and Express.js for business operations and data exchange.</li>
+                <li>MySQL schema and queries for product, inventory, sales and customer data.</li>
+                <li>End-to-end workflows connecting frontend modules, backend APIs and database.</li>
+              </ul>
+              <div class="chips chips--tech">
+                <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>REST APIs</span>
+              </div>
+              <div class="proj__links">
+                <a href="https://github.com/ranjith-fullstack" target="_blank" rel="noopener">VIEW ON GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="modules reveal">
+          <div class="module"><span class="module__check">✓</span><b>MODULE CLEAR</b><p>Nurse registration, renewal &amp; verification workflows</p></div>
+          <div class="module"><span class="module__check">✓</span><b>MODULE CLEAR</b><p>Subscriber, billing, payments &amp; invoice modules</p></div>
+          <div class="module"><span class="module__check">✓</span><b>MODULE CLEAR</b><p>Docker + GitHub Actions deployment pipelines</p></div>
+          <div class="module"><span class="module__check">✓</span><b>MODULE CLEAR</b><p>Production debugging &amp; integration testing</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 · EDUCATION / ARCHIVE ============ -->
+    <section class="section" id="education" data-label="05 · ARCHIVE">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker">[ 05 · ARCHIVE ]</p>
+          <h2 class="sec-title">EDUCATION &amp; LINKS</h2>
+          <span class="sec-rule"></span>
+        </header>
+
+        <div class="edu-grid">
+          <div class="panel edu reveal">
+            <div class="panel__bar"><span>[ DEGREE UNLOCKED ]</span></div>
+            <div class="panel__body edu__body">
+              <div class="edu__info">
+                <p class="edu__degree">B.E. — COMPUTER SCIENCE &amp; ENGINEERING</p>
+                <p class="edu__school">Saveetha School of Engineering, Chennai</p>
+                <p class="edu__meta"><span>2019 — 2023</span><span>CHENNAI, INDIA</span></p>
+              </div>
+              <div class="cgpa" aria-label="CGPA 8.3 out of 10">
+                <svg viewBox="0 0 120 120">
+                  <circle class="cgpa__track" cx="60" cy="60" r="52"/>
+                  <circle class="cgpa__fill" cx="60" cy="60" r="52"/>
+                </svg>
+                <div class="cgpa__label"><b class="stat-num" data-count="8.3" data-decimals="1">0</b><span>CGPA / 10</span></div>
+              </div>
+            </div>
+          </div>
+
+          <a class="panel gh reveal" href="https://github.com/ranjith-fullstack" target="_blank" rel="noopener">
+            <div class="panel__bar"><span>[ GITHUB PORTAL ]</span></div>
+            <div class="panel__body gh__body">
+              <svg class="gh__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.9 3.18 9.05 7.59 10.52.55.1.76-.24.76-.53 0-.26-.01-.95-.02-1.86-3.09.67-3.74-1.49-3.74-1.49-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.67.08-.67 1.11.08 1.7 1.14 1.7 1.14.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.47-.28-5.07-1.24-5.07-5.51 0-1.22.43-2.21 1.14-2.99-.11-.28-.5-1.41.11-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.56 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.22 2.66.11 2.94.71.78 1.14 1.77 1.14 2.99 0 4.28-2.61 5.23-5.09 5.5.4.35.76 1.03.76 2.08 0 1.5-.01 2.71-.01 3.08 0 .29.2.64.77.53A11.11 11.11 0 0 0 23.1 11.6C23.1 5.33 18.27.5 12 .5Z"/>
+              </svg>
+              <div>
+                <b>github.com/ranjith-fullstack</b>
+                <p>Full-stack builds, experiments &amp; open contributions.</p>
+              </div>
+              <span class="gh__cta">OPEN PORTAL ↗</span>
+            </div>
+          </a>
+
+          <div class="panel quick reveal">
+            <div class="panel__bar"><span>[ QUICK STATS ]</span></div>
+            <div class="panel__body quick__body">
+              <div><b class="stat-num" data-count="2">0</b><span>ENTERPRISES</span></div>
+              <div><b class="stat-num" data-count="2">0</b><span>DOMAINS</span></div>
+              <div><b class="stat-num" data-count="2">0</b><span>MAJOR PROJECTS</span></div>
+              <div><b class="stat-num" data-count="3" data-suffix="+">0</b><span>YEARS SHIPPING</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 · CONTACT ============ -->
+    <section class="section section--contact" id="contact" data-label="06 · CONTACT">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker">[ 06 · ESTABLISH CONNECTION ]</p>
+          <h2 class="sec-title">CONTACT</h2>
+          <span class="sec-rule"></span>
+        </header>
+
+        <div class="contact__panel panel reveal">
+          <div class="panel__bar"><span>[ COMM CHANNEL — ENCRYPTED ]</span></div>
+          <div class="panel__body contact__body">
+            <div class="contact__lead">
+              <h3>READY TO ENTER<br />THE GATE?</h3>
+              <p>
+                Open to Full-Stack, AI Engineering and Forward Deployed Engineer opportunities.
+                Send a quest invitation — responses within 24 hours.
+              </p>
+              <div class="status-pill">
+                <span class="status-pill__dot"></span>
+                ONLINE · AVAILABLE FOR HIRE
+              </div>
+            </div>
+
+            <div class="contact__channels">
+              <button class="channel" id="copyEmail" data-email="ranjithkumarreddy3108@gmail.com">
+                <span class="channel__label">EMAIL</span>
+                <b>ranjithkumarreddy3108@gmail.com</b>
+                <i class="channel__action">COPY</i>
+              </button>
+              <a class="channel" href="tel:+918008257039">
+                <span class="channel__label">PHONE</span>
+                <b>+91 8008257039</b>
+                <i class="channel__action">CALL</i>
+              </a>
+              <a class="channel" href="https://github.com/ranjith-fullstack" target="_blank" rel="noopener">
+                <span class="channel__label">GITHUB</span>
+                <b>ranjith-fullstack</b>
+                <i class="channel__action">VISIT</i>
+              </a>
+              <a class="channel" href="assets/Ranjith_FDE_Resume.pdf" download>
+                <span class="channel__label">RESUME</span>
+                <b>Ranjith_FDE_Resume.pdf</b>
+                <i class="channel__action">GET</i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="foot reveal">
+          <p>© 2026 SIRIGIREDDY RANJITH KUMAR REDDY · ALL SYSTEMS OPERATIONAL</p>
+          <p class="foot__hint">PRESS <kbd>?</kbd> FOR COMMANDS · <kbd>1</kbd>–<kbd>7</kbd> TO SNAP BETWEEN SECTIONS</p>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ TOASTS ============ -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <!-- ============ COMMAND MODAL ============ -->
+  <div class="cmd" id="cmd" aria-hidden="true">
+    <div class="cmd__box">
+      <div class="sys-window__bar"><span>[ SYSTEM COMMANDS ]</span></div>
+      <ul>
+        <li><kbd>1</kbd>–<kbd>7</kbd><span>Jump between sections</span></li>
+        <li><kbd>R</kbd><span>Summon resume (download)</span></li>
+        <li><kbd>G</kbd><span>Open GitHub portal</span></li>
+        <li><kbd>C</kbd><span>Copy email address</span></li>
+        <li><kbd>?</kbd><span>Toggle this panel</span></li>
+        <li><kbd>ESC</kbd><span>Close panel</span></li>
+      </ul>
+      <button class="cmd__close" id="cmdClose">CLOSE ✕</button>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script type="module" src="js/scene.js"></script>
+</body>
+</html>
