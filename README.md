@@ -3,7 +3,7 @@
 A 3D interactive, scroll-snapping portfolio themed after the **Solo Leveling "System"** UI —
 dark navy + neon cyan/violet, HUD panels, rank badges, quest logs and a WebGL gate.
 
-![profile](assets/profile.jpg)
+![profile]
 
 ## ✨ Features
 
