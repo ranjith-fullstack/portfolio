@@ -55,6 +55,17 @@
   window.addEventListener("load", boot);
   setTimeout(boot, 2400); // safety net
 
+  // web fonts can shift layout right after a #hash jump — re-align once settled
+  function realignHash() {
+    if (!location.hash || performance.now() > 5000) return;
+    const el = document.querySelector(location.hash);
+    if (el) el.scrollIntoView({ behavior: "auto", block: "start" });
+  }
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => setTimeout(realignHash, 60));
+  }
+  window.addEventListener("load", () => setTimeout(realignHash, 120));
+
   /* ---------------- 2. HUD: clock, greeting, scroll state ---------------- */
   const clock = $("#sysClock");
   function tickClock() {
@@ -174,7 +185,7 @@
     // stagger reveals per section for a clean cascade
     $$(".section").forEach((sec) => {
       $$(".reveal", sec).forEach((el, i) => {
-        el.style.transitionDelay = Math.min(i * 70, 420) + "ms";
+        el.style.transitionDelay = Math.min(i * 55, 330) + "ms";
       });
     });
 
@@ -313,8 +324,8 @@
       const px = (e.clientX - r.left) / r.width;
       const py = (e.clientY - r.top) / r.height;
       card.style.transform =
-        "perspective(1100px) rotateX(" + ((0.5 - py) * 7).toFixed(2) + "deg) rotateY(" +
-        ((px - 0.5) * 9).toFixed(2) + "deg) translateY(-6px)";
+        "perspective(1100px) rotateX(" + ((0.5 - py) * 4).toFixed(2) + "deg) rotateY(" +
+        ((px - 0.5) * 5).toFixed(2) + "deg) translateY(-4px)";
       card.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
       card.style.setProperty("--my", (py * 100).toFixed(1) + "%");
     });
@@ -365,7 +376,7 @@
       canvas.style.height = h + "px";
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      const count = Math.min(72, Math.round((w * h) / 24000));
+      const count = Math.min(42, Math.round((w * h) / 38000));
       dots = Array.from({ length: count }, () => ({
         x: Math.random() * w,
         y: Math.random() * h,
@@ -399,7 +410,7 @@
           const dx = d.x - o.x, dy = d.y - o.y;
           const dist2 = dx * dx + dy * dy;
           if (dist2 < 15000) {
-            const alpha = (1 - dist2 / 15000) * 0.14;
+            const alpha = (1 - dist2 / 15000) * 0.07;
             ctx.beginPath();
             ctx.moveTo(d.x, d.y);
             ctx.lineTo(o.x, o.y);

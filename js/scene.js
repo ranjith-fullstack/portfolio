@@ -15,6 +15,9 @@ async function initGate() {
 
   const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  // opaque clear colour identical to the page background — avoids alpha-compositing
+  // artifacts on GPU-accelerated captures while looking exactly the same
+  renderer.setClearColor(0x04070f, 1);
 
   const scene = new THREE.Scene();
   scene.fog = new THREE.FogExp2(0x04070f, 0.045);
